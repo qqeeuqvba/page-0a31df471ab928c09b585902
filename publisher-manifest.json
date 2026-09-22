@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c4a3d0157d919e957c2ff330",
+  "owner": "qqeeuqvba",
+  "repo": "page-0a31df471ab928c09b585902",
+  "title": "小夜XY",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0a31df471ab928c09b585902",
+      "a": "小夜XY",
+      "b": "2027最新官网",
+      "entity": "小夜XY",
+      "brand": "小夜XY",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a780ab7dece65c816a5033306c078b4886122be1ab2858cb5de2b51f5ec9620f",
+      "content": {
+        "primary_entity": "小夜XY",
+        "keyword1": "小夜XY",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，订阅导入后即可使用。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "根据日常流量和设备数量选定套餐，创建订阅后按客户端文档完成配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_DESCRIPTION": "，小夜XY提供按月与按年计费的加速订阅，基础版每月15元含100GB流量，旗舰版每月35元含300GB流量并支持5台设备，团队版每月85元含1000GB流量与20台设备授权。套餐区分普通线路、IPLC专线和VIP高带宽节点，可按流媒体、游戏加速和团队协作等场景选择。订阅配置过程围绕客户端导入展开，不同设备的客户端名称和安装方式可在对应文档中确认。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量和订阅周期三个角度梳理套餐，方便对照自己的使用场景。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB适合单人轻量浏览，旗舰版每月300GB适合流媒体与游戏，团队版每月1000GB适合多设备协作。",
+          "AI_FEATURE_TEXT_2": "按年付基础版150元、旗舰版350元、团队版850元，长期使用比按月续费更省，适合确定长期需求的用户。",
+          "AI_FEATURE_TEXT_3": "基础版支持3台设备，旗舰版5台，团队版20台，按常用手机、电脑和平板数量选择对应授权档位。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按周期计费",
+          "AI_FEATURE_TITLE_3": "按设备授权",
+          "AI_GUIDE_INTRO": "从明确需求到完成订阅导入，三个步骤即可开始使用小夜XY。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "小夜XY是一款面向海外访问场景的加速订阅服务，提供基础版、旗舰版和团队版三档套餐，覆盖100GB至1000GB月流量，支持3台至20台设备同时在线，用户可依据流媒体、游戏或团队协作需求选择对应线路与授权数量。",
+          "AI_HERO_SUBTITLE": "小夜XY加速订阅套餐",
+          "AI_HIGHLIGHT_1": "基础版每月15元含100GB流量",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线游戏优化",
+          "AI_HIGHLIGHT_3": "团队版支持20台设备在线",
+          "AI_PLANS_INTRO": "基础版每月15元、旗舰版每月35元、团队版每月85元；按年付分别为150元、350元和850元，流量与设备数量逐档提升，可按使用规模对照选择。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、同时在线设备数量和是否需要专线加速，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备操作系统、客户端类型与授权台数是否匹配。",
+          "AI_STEP_TEXT_3": "按照对应客户端文档导入订阅地址，完成配置后即可在已授权的设备上使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "小夜XY加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月含 100GB 流量，支持 3 台设备；旗舰版 ¥35/月含 300GB，支持 5 台设备并带 IPLC 专线；团队版 ¥85/月含 1000GB，支持 20 台设备。按人数和流量选即可。",
+          "AI_FAQ_ANSWER_2": "订阅链接可在客户端内导入，Clash 系客户端支持一键从链接生成配置，Shadowrocket 与 v2rayNG 可扫码或粘贴链接。具体步骤以各客户端文档为准。",
+          "AI_FAQ_ANSWER_3": "一个账号可同时在线的设备数由套餐决定，基础版 3 台、旗舰版 5 台、团队版 20 台。超出时新设备可能无法连接，可升级套餐解决。",
+          "AI_FAQ_ANSWER_4": "月付适合短期体验，年付折算后每月更低，如基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850。长期使用选年付更划算，但建议先月付确认线路质量。",
+          "AI_FAQ_ANSWER_5": "可在客户端内切换节点或重连订阅。旗舰版带 IPLC 专线，对延迟敏感的游戏或视频场景可优先选用专线节点，实际速度受本地网络影响。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "小夜XY 套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数有限制吗？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "连接慢或断线怎么处理？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qytqn.cn",
+    "host": "qytqn.cn"
+  },
+  "file_hashes": {
+    "index.html": "d3ae51b4b3994bbf76910e306dac8900ec635385ab37747b613752ced4ffdd0c",
+    "sitemap.xml": "db4f9ba20d1484a30e9acfeaa6547765067fc9d72777136382f536b612c8624a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ee8dcc476a7313e45602d11b10487daf1e8e4a3071773e15a1dd78ab8f6730d6",
+    "robots.txt": "60fb4884156ceaea9e2864a1ed8a52d88e377c62f5c6b13d0486a2345afbe7a7",
+    "4bc4037dd3f15d7cc217c5088604dfae.txt": "19587ae554d473e5e08cff4f798bea8fa77e9ca652348fdfcd3f3f4487b1e6ed"
+  },
+  "revision": "510a4d0f21067f73fe88cd4f6d57a247ca9ad709919b390dfd08567fa6ecaf6b"
+}
